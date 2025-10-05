@@ -1,0 +1,54 @@
+body {
+    background:linear-gradient(to right, black, rgb(176, 189, 189)) ;
+    display: flex;
+    justify-content: center;
+    height: 108vh;
+}
+
+.card{
+    width: 330px;
+    height: 260px;
+    margin-top: 150px;
+    background: transparent;
+    outline: auto;
+    border-radius: 20px;
+
+    h1{
+        margin-left: 120px;
+    }
+
+    input {
+        margin-left: 75px;
+        margin-top: 10;
+        padding: 10px 5px;
+        background: transparent;
+        outline: auto;
+        border-radius: 10px;
+    }
+    
+    button{
+        padding:5px 15px;
+        margin-left: 120px;
+        margin-top: 20px;
+        border-radius: 10px;
+        background: transparent;
+        border:none;
+        outline:none;
+    }
+
+    .tombol{
+        transition:0.3s;
+        outline:auto;
+        padding: 5px 15px;
+        color:black;
+        border-radius: 10px;
+        margin-left:-3px;
+        display: inline-block;
+
+    }
+
+    .tombol:hover{
+        transform:scale(1.1);
+    }
+
+}
